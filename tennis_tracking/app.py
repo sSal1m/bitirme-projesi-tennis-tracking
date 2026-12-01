@@ -358,6 +358,11 @@ class MainWindow(QMainWindow):
         self.name = QLineEdit()
         self.name.setPlaceholderText("Antrenman adı")
         form.addRow("Ad", self.name)
+        # mode selector: wall tennis (default) vs table tennis; same UI shell
+        self.mode = QComboBox()
+        self.mode.addItem("Duvar tenisi", "wall_tennis")
+        self.mode.addItem("Masa tenisi", "table_tennis")
+        form.addRow("Mod", self.mode)
         self.hand = QComboBox()
         self.hand.addItems(["Sağ el", "Sol el"])
         form.addRow("Raket eli", self.hand)
@@ -425,7 +430,7 @@ class MainWindow(QMainWindow):
         setup.addStretch()
         for widget in self.setup_panel.findChildren(QPushButton):
             widget.setMinimumHeight(34)
-        for widget in (self.name, self.hand, self.distance, self.detector):
+        for widget in (self.name, self.mode, self.hand, self.distance, self.detector):
             widget.setMinimumHeight(30)
         self.setup_panel.setMinimumHeight(setup.sizeHint().height())
         self.setup_scroll.setWidget(self.setup_panel)
@@ -650,6 +655,7 @@ class MainWindow(QMainWindow):
             fps=info.fps,
             width=info.width,
             height=info.height,
+            mode=self.mode.currentData(),
         )
         self.canvas.points = []
         self.canvas.mode = "view"
@@ -690,6 +696,10 @@ class MainWindow(QMainWindow):
         if self.video_path != session.video_path:
             return
         self.session = session
+        index = self.mode.findData(session.mode)
+        self.mode.blockSignals(True)
+        self.mode.setCurrentIndex(index if index >= 0 else 0)
+        self.mode.blockSignals(False)
         self.canvas.points = deepcopy(session.calibration.wall)
         self.canvas.set_session(session)
         self.wall_chart.target = session.calibration.target
@@ -1044,6 +1054,7 @@ class MainWindow(QMainWindow):
             detector=detector,
             model_path=model,
             model_sha256=fingerprint(model) if model else None,
+            mode=self.mode.currentData(),
         )
 
     def start_analysis(self):
@@ -1301,6 +1312,9 @@ class MainWindow(QMainWindow):
         self.canvas.set_session(None)
         self.canvas.set_image(QImage())
         self.canvas.points = []
+        self.mode.blockSignals(True)
+        self.mode.setCurrentIndex(0)
+        self.mode.blockSignals(False)
         self.canvas.mode = "view"
         self.wall_capture = False
         self.timeline.setValue(0)

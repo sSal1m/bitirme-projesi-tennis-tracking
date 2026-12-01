@@ -187,6 +187,13 @@ class Session:
     automatic_shots: list[Shot] = field(default_factory=list)
     shots: list[Shot] = field(default_factory=list)
     schema_version: int = 1
+    mode: str = "wall_tennis"  # ModeProfile id; default keeps old sessions wall
+
+    def profile(self):
+        """The ModeProfile for this session (old sessions -> wall tennis)."""
+        from .modes import get_profile
+
+        return get_profile(self.mode)
 
     def summary_at(self, t: float) -> dict:
         included = [shot for shot in self.shots if shot.included and shot.contact_t <= t]
