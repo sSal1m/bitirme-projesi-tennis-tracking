@@ -45,6 +45,7 @@ from .domain import Calibration, Session, Shot, approach_speed, approach_speed_c
 from .hardware import send_summary
 from .rendering import export_video
 from .storage import SessionStore, export_csv, export_json
+from .table_tennis_ui import TableTennisTab
 from .video import frame_at, probe
 from .widgets import LiveMetric, MetricCard, SpeedChart, VideoCanvas, WallChart, as_qimage
 
@@ -172,6 +173,10 @@ class MainWindow(QMainWindow):
         self.sink = QVideoSink(self)
         self.player.setVideoSink(self.sink)
         self._build()
+        self.table_tennis = TableTennisTab(self.store.root / "table_tennis", self.run_work)
+        self.table_tennis.message.connect(self.notify)
+        self.tabs.addTab(self.table_tennis, "Masa tenisi")
+        self.tabs.currentChanged.connect(self.tab_changed)
         self.sink.videoFrameChanged.connect(self.video_frame)
         self.player.positionChanged.connect(self.position_changed)
         self.player.durationChanged.connect(lambda ms: self.timeline.setMaximum(ms))
@@ -564,6 +569,9 @@ class MainWindow(QMainWindow):
         return self.worker is not None and self.worker.isRunning()
 
     def open_video(self):
+        if self.tabs.currentWidget() is self.table_tennis:
+            self.table_tennis.open_video()
+            return
         path, _ = QFileDialog.getOpenFileName(
             self, "Antrenman videosu", "", "Videolar (*.mp4 *.mov *.mkv *.avi)"
         )
@@ -609,6 +617,9 @@ class MainWindow(QMainWindow):
         )
 
     def load_demo(self):
+        if self.tabs.currentWidget() is self.table_tennis:
+            self.table_tennis.load_demo()
+            return
         if self.is_busy():
             return
         from .demo import create_demo
@@ -1249,6 +1260,9 @@ class MainWindow(QMainWindow):
             self.refresh_results()
 
     def export_results(self):
+        if self.tabs.currentWidget() is self.table_tennis:
+            self.table_tennis.export_csv()
+            return
         if not self.session or self.is_busy():
             return
         path, chosen = QFileDialog.getSaveFileName(
@@ -1303,7 +1317,17 @@ class MainWindow(QMainWindow):
             event.ignore()
         else:
             self.player.stop()
+            self.table_tennis.player.stop()
             event.accept()
+
+    def tab_changed(self, index):
+        if self.tabs.widget(index) is self.table_tennis:
+            self.player.pause()
+            self.title.setText("Masa tenisi · Antrenman laboratuvarı")
+            self.notify(self.table_tennis.status.text())
+        else:
+            self.table_tennis.player.pause()
+            self.title.setText(self.session.name if self.session else "Bir duvar. Daha iyi bir oyun.")
 
 
 def main():

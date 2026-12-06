@@ -28,6 +28,19 @@ Arayüzü denemek için **Örnek oturumu keşfet** düğmesi var. Bu video ve et
 - ESP32'ye USB üzerinden özet gönderme ve karttan alındı yanıtını kontrol etme.
 - Çekim bazında veri hazırlama, yerel kutu etiketleyici, RF-DETR eğitim aracı ve değerlendirme aracı.
 - RF-DETR pilot boru hattı: klib bazlı bölme, Colab'a hazır arşiv, tek tikla eğitim notebook'u.
+- Ayrı **Masa tenisi** sekmesi: beyaz/turuncu top takibi, dört köşeli masa kalibrasyonu, sekme inceleme, hedef haritası, ralli adayları, bağımsız kayıt ve CSV çıktısı.
+
+## Masa tenisi
+
+**Masa tenisi** sekmesinde kendi videosunu yükle veya **Örnek oturum** ile açıkça sentetik olan gösterimi aç. Kamera sabit, masanın tamamı ve top görünür olsun. Yan-çapraz veya hafif yüksek açı, iyi ışık ve normal hızda 60–120 FPS kayıt önerilir. Çok üstten çekimde dikey sekme hareketi görünmeyebilir.
+
+1. Beyaz/turuncu top rengini seç. **Masanın 4 köşesini seç** ile uzak sol, uzak sağ, yakın sağ ve yakın sol köşeyi sırayla işaretle. File, uzak ve yakın kenarların ortasında olmalı.
+2. Hedefi uzak/yakın yarı olarak seç veya masa haritasında sürükleyerek özel hedef oluştur. Hedef video üzerine de aynı masa koordinatlarıyla çizilir.
+3. **Masa tenisini analiz et** ile topun gözlenen hareketinden sekme adayları çıkarılır. İşlem sırasında pencerenin altındaki **İptal** düğmesi kullanılabilir; yeniden analiz ayrı kayıt oluşturur.
+4. Listeden veya haritadan sekme seç; video ilgili kareye gider. Kare düğmeleriyle kontrol et, istersen FH/BH/servis etiketi verip **Onayla** kullan. Hatalı adayı **Hariç / dahil** ile çıkar. Eksik temas için **Bu karede elle sekme ekle** düğmesine basıp topun masaya değdiği merkeze tıkla.
+5. İsabet yüzdesi yalnızca dahil edilmiş, onaylanan sekmelerden hesaplanır. Ralli adayları, aralarında seçilen mola süresinden fazla boşluk olmayan en az iki sekmelik gruplardır; maç skoru veya raket vuruş sayısı değildir.
+
+Masa tenisi kayıtları `data/table_tennis/` altında ayrı JSON dosyalarında tutulur; sekmedeki kayıt listesinden tekrar açılır, **Kaydı sil** ile kaynak video korunarak kaldırılır. **CSV dışa aktar** etiketleri, inceleme ve dahil durumlarını da içerir. Top/raket örtülmesi, beyaz çizgiler, ışık, bulanıklık ve kamera açısı otomatik tespiti etkiler. Bu mod deneysel renk/hareket takibidir; duvar tenisi için eğitilmiş RF-DETR modeli masa tenisi modeli olarak kullanılmaz. Gerçek saha doğruluğu henüz ölçülmedi; spin, otomatik FH/BH ve gerçek 3B hız üretilmez.
 
 ## RF-DETR pilot eğitimi (Colab)
 
