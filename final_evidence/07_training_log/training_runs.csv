@@ -1,0 +1,5 @@
+date,sport,model,resolution,epochs_requested,epochs_actual,data_version,val_metric,test_metric,outcome
+2026-11-13,wall,RFDETRNano,576,40,unknown (early),original single-video,unknown (legacy valid table in TEST_RAPORU),NOT MEASURED,baseline kept as wall-nano fallback
+2026-12-07,table,RFDETRNano,640,40,~19 early stop,batch1 train 405/valid 127,mAP50:95 0.2334 best EMA 0.2510@ep11,ball AP50 0.4091 racket 0.7548,kept as fallback table-nano_batch1
+2026-12-09,table,RFDETRNano,640,40,~13 early stop,batch12 train 803/valid 127,mAP50:95 0.2134 mAP50 0.6757 best EMA 0.2167@ep5,ball AP50 0.4814 racket 0.7394,FINAL table model (default)
+2026-12-11,wall,RFDETRNano,640,40,~13 early stop,batch123 train 2230/valid 350,mAP50:95 0.3264 mAP50 0.8293 best EMA 0.3489@ep5,NOT MEASURED (test unlabelled),FINAL wall model (default)

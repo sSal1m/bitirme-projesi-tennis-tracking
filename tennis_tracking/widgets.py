@@ -78,7 +78,13 @@ class VideoCanvas(QWidget):
         if self.mode == "calibrate":
             return self.points
         if self.session:
-            return self.session.calibration.wall
+            calibration = getattr(self.session, "calibration", None)
+            wall = getattr(calibration, "wall", None)
+            if wall is not None:
+                return wall
+            corners = getattr(calibration, "corners", None)
+            if corners is not None:
+                return corners
         return self.points
 
     def corner_at(self, position) -> int | None:
@@ -512,9 +518,16 @@ class WallChart(QWidget):
         elif mode == "new":
             values = [min(sx, end[0]), min(sy, end[1]), max(sx, end[0]), max(sy, end[1])]
         elif mode == "corner":
+            # Polygon order: 0=(x0,y0) 1=(x1,y0) 2=(x1,y1) 3=(x0,y1).
             values = [x0, y0, x1, y1]
-            values[index * 2] = end[0]
-            values[index * 2 + 1] = end[1]
+            if index == 0:
+                values[0], values[1] = end[0], end[1]
+            elif index == 1:
+                values[2], values[1] = end[0], end[1]
+            elif index == 2:
+                values[2], values[3] = end[0], end[1]
+            else:
+                values[0], values[3] = end[0], end[1]
         else:  # edge: 0 top, 1 right, 2 bottom, 3 left
             values = [x0, y0, x1, y1]
             if index == 0:

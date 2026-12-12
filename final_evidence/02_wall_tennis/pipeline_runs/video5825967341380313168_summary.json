@@ -1,0 +1,29 @@
+{
+  "video": "video5825967341380313168.mp4",
+  "analysed_file": "video5825967341380313168_first30s.mp4",
+  "mode": "clip_30s",
+  "duration_s": 30.0,
+  "processing_seconds": 930.32,
+  "effective_fps": 0.032,
+  "model": "wall-batch123.pth",
+  "summary": {
+    "strokes": 11,
+    "forehand": 5,
+    "backhand": 1,
+    "unknown": 5,
+    "localized": 7,
+    "unlocalized": 4,
+    "hits": 1,
+    "hit_rate": 14.3,
+    "approach_kmh": null,
+    "peak_kmh": null,
+    "forehand_kmh": null,
+    "backhand_kmh": null,
+    "reviewed": 0,
+    "mean_interval_s": 1.383,
+    "placement_spread": 0.3103
+  },
+  "warnings": [
+    "Hafif kamera kayması saptandı: hedef isabeti yaklaşık değerdir; duvar noktalarını incele."
+  ]
+}

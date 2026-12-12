@@ -1,0 +1,6 @@
+scope,class,ap,precision,recall,f1,tp,fp,fn,gt
+valid,ball,0.3952,0.2857,0.4507,0.3497,32,80,39,71
+valid,racket,0.8702,0.8606,0.8304,0.8452,142,23,29,171
+valid,overall,0.6327,0.6282,0.719,0.6705,174,103,68,
+how_to_do_a_behind_the_back_shot_ft-0f1534,ball,0.3952,0.2857,0.4507,0.3497,32,80,39,71
+how_to_do_a_behind_the_back_shot_ft-0f1534,racket,0.8702,0.8606,0.8304,0.8452,142,23,29,171

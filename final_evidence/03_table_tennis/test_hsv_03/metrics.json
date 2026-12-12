@@ -1,0 +1,123 @@
+{
+  "sport": "table",
+  "split": "test",
+  "detector": "hsv",
+  "temporal_filter": "off",
+  "weights": null,
+  "architecture": null,
+  "resolution": null,
+  "conf_threshold": 0.35,
+  "pred_threshold": 0.05,
+  "iou_threshold": 0.5,
+  "images_evaluated": 206,
+  "missing_images": [],
+  "per_class": {
+    "ball": {
+      "class": "ball",
+      "gt": 142,
+      "tp": 7,
+      "fp": 15151,
+      "fn": 135,
+      "precision": 0.0005,
+      "recall": 0.0493,
+      "f1": 0.0009,
+      "ap": 0.0009
+    },
+    "racket": {
+      "class": "racket",
+      "gt": 284,
+      "tp": 0,
+      "fp": 0,
+      "fn": 284,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "ap": 0.0
+    }
+  },
+  "overall": {
+    "ap50": 0.0004,
+    "tp": 7,
+    "fp": 15151,
+    "fn": 419,
+    "precision": 0.0005,
+    "recall": 0.0164,
+    "f1": 0.0009
+  },
+  "per_video": {
+    "this_rally_didn_t_want_to_end_shorts-88b701": {
+      "images": 92,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 66,
+          "tp": 1,
+          "fp": 1326,
+          "fn": 65,
+          "precision": 0.0008,
+          "recall": 0.0152,
+          "f1": 0.0014,
+          "ap": 0.0001
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 136,
+          "tp": 0,
+          "fp": 0,
+          "fn": 136,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0001,
+        "tp": 1,
+        "fp": 1326,
+        "fn": 201,
+        "precision": 0.0008,
+        "recall": 0.005,
+        "f1": 0.0013
+      }
+    },
+    "very_effective_backhand_serve_tactic-a9e256": {
+      "images": 114,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 76,
+          "tp": 6,
+          "fp": 13825,
+          "fn": 70,
+          "precision": 0.0004,
+          "recall": 0.0789,
+          "f1": 0.0009,
+          "ap": 0.0019
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 148,
+          "tp": 0,
+          "fp": 0,
+          "fn": 148,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0009,
+        "tp": 6,
+        "fp": 13825,
+        "fn": 218,
+        "precision": 0.0004,
+        "recall": 0.0268,
+        "f1": 0.0009
+      }
+    }
+  },
+  "dataset": "C:\\Users\\Digital World\\Videos\\table_tennis_dataset_batch12",
+  "note": "Operating point 0.30 was fixed from validation sweeps before this test run; thresholds were NOT tuned on test."
+}

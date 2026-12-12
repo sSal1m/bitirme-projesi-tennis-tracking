@@ -1,0 +1,3 @@
+# Wall-tennis batch2 exclusions (talk/screens). One basename per line.
+# Empty for now: extraction already filters to play moments; add names
+# found during manual labelling review (files stay on disk).

@@ -1,0 +1,116 @@
+tennisTracking-main/
+├── docs/
+│   ├── CEKIM.md
+│   ├── COLAB_TRAINING.md
+│   ├── DATA_PLAN.md
+│   ├── DONANIM.md
+│   ├── HARDWARE_PLAN.md
+│   ├── MODEL_EGITIMI.md
+│   ├── PROJE.md
+│   ├── SISTEM_ENVANTERI.json
+│   ├── SISTEM_HARITASI.md
+│   └── TEST_RAPORU.md
+├── duvar_tenis.egg-info/
+│   ├── dependency_links.txt
+│   ├── entry_points.txt
+│   ├── PKG-INFO
+│   ├── requires.txt
+│   ├── SOURCES.txt
+│   └── top_level.txt
+├── firmware/
+│   ├── src/
+│   │   └── main.cpp
+│   └── platformio.ini
+├── models/
+│   ├── masa_tenisi_modeli/
+│   │   ├── table-nano.json
+│   │   ├── table-nano.pth
+│   │   ├── table-nano_batch1.json
+│   │   └── table-nano_batch1.pth
+│   ├── pose_landmarker_lite.sha256
+│   ├── pose_landmarker_lite.task
+│   ├── README.md
+│   ├── wall-batch123.json
+│   ├── wall-batch123.pth
+│   ├── wall-nano.json
+│   └── wall-nano.pth
+├── notebooks/
+│   └── train_wall.ipynb
+├── scripts/
+│   ├── eval/
+│   ├── compare_detectors.py
+│   ├── compare_sessions.py
+│   ├── download_pose.py
+│   ├── eval_tt_detector.py
+│   ├── eval_tt_shots.py
+│   ├── evaluate.py
+│   ├── extract_frames.py
+│   ├── extract_tt_frames.py
+│   ├── extract_wall_frames.py
+│   ├── make_colab_notebook.py
+│   ├── oled_simulator.py
+│   ├── pack_pilot.py
+│   ├── run_rfdetr_session.py
+│   ├── screenshot_session.py
+│   ├── split_pilot.py
+│   ├── split_video.py
+│   ├── train_detector.py
+│   ├── tt_exclude.txt
+│   ├── tt_extract_config.json
+│   ├── tt_extract_config_batch2.json
+│   ├── tt_splits_batch1.json
+│   ├── tt_splits_batch2.json
+│   ├── wall_exclude.txt
+│   ├── wall_extract_config.json
+│   ├── wall_splits_batch2.json
+│   └── wall_splits_batch3.json
+├── tennis_tracking/
+│   ├── __init__.py
+│   ├── analysis.py
+│   ├── app.py
+│   ├── config.json
+│   ├── demo.py
+│   ├── detection.py
+│   ├── domain.py
+│   ├── evaluation.py
+│   ├── hardware.py
+│   ├── labeler.py
+│   ├── modelinfo.py
+│   ├── rendering.py
+│   ├── storage.py
+│   ├── table_tennis.py
+│   ├── table_tennis_ui.py
+│   ├── video.py
+│   └── widgets.py
+├── tests/
+│   ├── conftest.py
+│   ├── test_analysis.py
+│   ├── test_audio.py
+│   ├── test_calibration_ux.py
+│   ├── test_compare_detectors.py
+│   ├── test_dataset.py
+│   ├── test_domain.py
+│   ├── test_evaluation.py
+│   ├── test_hardware_protocol.py
+│   ├── test_labeler.py
+│   ├── test_model_defaults.py
+│   ├── test_pilot_data.py
+│   ├── test_pose.py
+│   ├── test_table_tennis.py
+│   ├── test_ui.py
+│   └── test_video.py
+├── Baslat.cmd
+├── Kurulum.cmd
+├── PILOT_EGITIM.md
+├── PilotPaketle.cmd
+├── pyproject.toml
+├── README.md
+├── requirements-lock.txt
+├── THIRD_PARTY_NOTICES.md
+├── train.zip
+├── train_colab.ipynb
+├── train_tt_colab.ipynb
+├── tt_eval_batch1.json
+├── tt_eval_batch12.json
+└── valid.zip
+(excludes .venv/.git/caches/data/datasets/backups/videos)

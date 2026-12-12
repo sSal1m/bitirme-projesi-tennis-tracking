@@ -1,0 +1,15 @@
+{
+  "device": "CPU only (torch 2.15.0+cpu; RTX 4050 present but CUDA build absent). CPU: i7-13650HX.",
+  "clip_duration_s": 20.0,
+  "wall": {
+    "runs_s": [677.4, 640.0],
+    "mean_s": 658.7,
+    "std_s": 26.4,
+    "effective_fps": 0.03,
+    "note": "2 of 3 planned runs completed; 3rd killed by session timeout. Wall analysis includes MediaPipe pose at 60 fps -> ~33x slower than realtime on CPU. Strokes found: 11 (both runs, deterministic)."
+  },
+  "table": {
+    "status": "NOT MEASURED in this session (no completed timed runs; timeout during wall runs).",
+    "note": "Table analyze_table has no pose step and is expected to be several times faster than wall, but no number is claimed without a completed timed run."
+  }
+}

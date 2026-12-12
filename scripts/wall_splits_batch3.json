@@ -1,0 +1,30 @@
+{
+  "video5825967341380313165.mp4": {
+    "split": "train",
+    "cap": 180
+  },
+  "video5825967341380313168.mp4": {
+    "split": "train",
+    "cap": 110
+  },
+  "video5825967341380313170.mp4": {
+    "split": "train",
+    "cap": 220
+  },
+  "video5825967341380313171.mp4": {
+    "split": "valid",
+    "cap": 110
+  },
+  "video5825967341380313172.mp4": {
+    "split": "train",
+    "cap": 80
+  },
+  "video5825967341380313173.mp4": {
+    "split": "train",
+    "cap": 90
+  },
+  "video5825967341380313174.mp4": {
+    "split": "train",
+    "cap": 95
+  }
+}

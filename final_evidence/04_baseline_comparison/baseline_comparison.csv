@@ -1,0 +1,20 @@
+sport,split,detector,class,AP50,precision,recall,F1,TP,FP,FN
+table,test,RF-DETR,ball,0.4814,0.3938,0.5352,0.4537,76,117,66
+table,test,RF-DETR,racket,0.7394,0.8436,0.6268,0.7192,178,33,106
+table,test,RF-DETR,overall,0.6104,0.6287,0.5962,0.612,254,150,172
+table,test,RF-DETR+temporal,ball,0.4859,0.4153,0.5352,0.4677,76,107,66
+table,test,RF-DETR+temporal,racket,0.7394,0.8436,0.6268,0.7192,178,33,106
+table,test,RF-DETR+temporal,overall,0.6126,0.6447,0.5962,0.6195,254,140,172
+table,test,HSV,ball,0.0009,0.0005,0.0493,0.0009,7,15151,135
+table,test,HSV,racket,0.0,0.0,0.0,0.0,0,0,284
+table,test,HSV,overall,0.0004,0.0005,0.0164,0.0009,7,15151,419
+wall,valid (NOT test),RF-DETR,ball,0.7503,0.7331,0.8224,0.7752,250,91,54
+wall,valid (NOT test),RF-DETR,racket,0.9438,0.9169,0.9613,0.9386,298,27,12
+wall,valid (NOT test),RF-DETR,overall,0.847,0.8228,0.8925,0.8563,548,118,66
+wall,valid (NOT test),HSV,ball,0.03,0.0453,0.1809,0.0724,55,1160,249
+wall,valid (NOT test),HSV,racket,0.0,0.0,0.0,0.0,0,0,310
+wall,valid (NOT test),HSV,overall,0.015,0.0453,0.0896,0.0601,55,1160,559
+wall,test,RF-DETR,ball,0.6789,0.8611,0.6414,0.7352,93,15,52
+wall,test,RF-DETR,racket,0.8073,0.8878,0.7632,0.8208,87,11,27
+wall,test,HSV,ball,0.2411,0.2985,0.4138,0.3468,60,141,85
+wall,test,HSV,racket,0.0,0.0,0.0,0.0,0,0,114

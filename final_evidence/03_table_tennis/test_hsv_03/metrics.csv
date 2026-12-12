@@ -1,0 +1,8 @@
+scope,class,ap,precision,recall,f1,tp,fp,fn,gt
+test,ball,0.0009,0.0005,0.0493,0.0009,7,15151,135,142
+test,racket,0.0,0.0,0.0,0.0,0,0,284,284
+test,overall,0.0004,0.0005,0.0164,0.0009,7,15151,419,
+this_rally_didn_t_want_to_end_shorts-88b701,ball,0.0001,0.0008,0.0152,0.0014,1,1326,65,66
+this_rally_didn_t_want_to_end_shorts-88b701,racket,0.0,0.0,0.0,0.0,0,0,136,136
+very_effective_backhand_serve_tactic-a9e256,ball,0.0019,0.0004,0.0789,0.0009,6,13825,70,76
+very_effective_backhand_serve_tactic-a9e256,racket,0.0,0.0,0.0,0.0,0,0,148,148

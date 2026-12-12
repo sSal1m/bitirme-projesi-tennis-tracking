@@ -1,6 +1,7 @@
 """Locate the bundled RF-DETR model and fingerprint model weights.
 
-The app ships with ``models/wall-nano.pth``. When it is present the app should
+The app ships with ``models/wall-batch123.pth`` (the older ``wall-nano.pth``
+remains selectable as a fallback). When it is present the app should
 start in RF-DETR mode instead of the experimental colour tracker, and every
 stored session should record which weights produced it.
 """
@@ -11,7 +12,7 @@ import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_MODEL_NAME = "wall-nano.pth"
+DEFAULT_MODEL_NAME = "wall-batch123.pth"
 
 _FINGERPRINTS: dict[str, str] = {}
 

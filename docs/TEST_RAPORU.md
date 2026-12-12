@@ -1,5 +1,101 @@
 # Doğrulama kaydı — 29 Eylül 2026
 
+## Masa tenisi batch1 + batch2 — 9 Aralık 2026
+
+### Batch 2 (9 Aralık 2026)
+
+- Yeni kareler: **419** (395 top algılanan), tamamı `train` bölümüne.
+  Kaynaklar: WTT MA Yeongjun–Bonchev finali (158), Naura–Areta amatör
+  finali (84), Harimoto–Sun Yingsha rallisi (42), 10 Tips gösteri
+  vuruşları (32) ve batch1 videolarına üst sınır artışı (#1 +60, #7 +43).
+- Çıkarma yapılandırması **2.0.0**: top kabul eşiği **0.45** (batch1: 0.35),
+  `hard_fraction=0.2` tanıtıldı ancak tüm yeni videolarda **hard_kept=0**
+  ölçüldü — 0.45 üzerindeki açık toplar üst sınırı doldurdu.
+- `valid` (149 kare, tek video) ve `test` (248 kare, #13+#14) batch2'de
+  değiştirilmedi; test donduruldu.
+- Toplam veri: train 872 / valid 149 / test 248 = 1269 kare; manifest ↔
+  disk bire bir eşleşiyor. Etiketleme bu kayda göre sürüyor; kutu denetimi
+  ve Colab paketi etiketleme bitiminde yeniden üretilecek.
+
+**Etiketleme sonrası (aynı gün):**
+
+- Kutu denetimi (train, eski+yeni): biçim hatası 0, sınır dışı 0, sıfır
+  boyut 0, sınıf dışı 0. Train COCO: 824 kare, 1213 kutu.
+- Batch2 etiketleri: **188 ball / 286 racket** (419 kareden 184'ü kutusuz
+  kaydedildi). Batch1 etiketleri aynı oturumda 35 karede güncellendi
+  (32 kutu eklendi, 8 silindi): ball 250→265, racket 465→474.
+- **Dışlananlar toplam 133** (112 batch1 + 21 batch2 onaylı): 18'i 10Tips
+  konuşma kareleri, 3'ü ekran (subscribe/sonuç/altyazı). Dosyalar diskte
+  kaldı; manifest `excluded` sütunu ve paket filtresi güncel.
+- **Raket kuralı:** yalnızca oyun ve hazırlık ânındaki raketler etiketlenir;
+  puan arası duruşlardaki raketler etiketlenmez. Model tarafından ≥0.50
+  güvenle bulunan ancak etiketsiz 76 kare bu kurala göre incelendi ve
+  **hiçbiri etiketlenmedi** (duruş arası kareler); `train` COCO'suna dokunulmadı.
+- Paket yeniden üretildi (`table_tennis_dataset_batch12`): train 803 kare
+  (453 ball / 758 racket, 212 kutusuz), valid 127 (71/171), test 206 (142/284,
+  yalnızca yerel). `train.zip`/`valid.zip` aynı `pack_pilot.py` biçiminde.
+
+**Batch1 vs batch12 karşılaştırması — test (tek ölçüm, eşik 0.30 sabit):**
+
+| Sınıf | Ölçü | batch1 | batch12 |
+|---|---|---|---|
+| ball | AP | 0.4091 | **0.4814** |
+| ball | Precision | 0.3523 | 0.3938 |
+| ball | Recall | 0.4789 | **0.5352** |
+| ball | TP/FP/FN | 68/125/74 | 76/117/66 |
+| racket | AP | 0.7548 | 0.7394 |
+| racket | Precision | 0.7304 | **0.8436** |
+| racket | Recall | 0.7535 | 0.6268 |
+| racket | TP/FP/FN | 214/79/70 | 178/33/106 |
+
+- Eşik **0.30** iki modelde de sabit tutuldu; test üzerinde hiç eşik ayarı
+  yapılmadı. Sonuç: top her ölçüde iyileşti; raket daha kesin ama daha az
+  duyarlı (P↑, R↓) — dengeli ve kabul edilebilir trade-off.
+- #13 analizi sayıları (41 sekme / 21 şut adayı) **sağlık ölçüsü değildir**;
+  bunlar aynı videoda aynı kalibrasyonla iki modelin aday üretim sayılarıdır,
+  yalnızca göreli karşılaştırma için kaydedildi.
+- Raket eşik taraması yalnızca **valid** üzerinde yapıldı (yeni model):
+  0.20 → P 0.7463 / R 0.8772; **0.30 → P 0.8606 / R 0.8304 (en dengeli)**;
+  0.40 → P 0.9085 / R 0.7544. Varsayılan 0.30 korundu.
+- Yeni model (`models/masa_tenisi_modeli/table-nano.pth`, sha256 `1e3b57e5…`)
+  varsayılan yapıldı; batch1 modeli `table-nano_batch1.pth` yedeği olarak kaldı.
+
+### Batch 1 modeli (RFDETRNano, 640, 40 epoch istenen)
+
+- Valid (eğitim kaydı): mAP50:95 **0.2334**, mAP50 **0.6214**, en iyi F1
+  **0.651** (P 0.852 / R 0.539); en iyi EMA checkpoint epoch 11'de (**0.2510**).
+- Test (tek seferlik, eşik 0.30, `scripts/eval_tt_detector.py`):
+  ball AP **0.4091**, P 0.3523, R 0.4789 (68/142 karede top algılandı);
+  racket AP **0.7548**, P 0.7304, R 0.7535.
+- Zamansal filtre valid'de: FP 134→91, recall aynı (0.4085), AP 0.2861→0.3012
+  (`valid_filter_comparison.json`). Filtre test üzerinde hiç ayarlanmadı.
+
+## Duvar tenisi batch2 + batch3 — 10 Aralık 2026
+
+- **Batch2 (internet videoları, 781 kare):** train'e TENİS DUVAR (220),
+  Ultimate (170), Tennis Wall Drills (160), Forehand Practice (60),
+  TECHNIQUE (60), beginners (26), shorts (25); valid'e Target Training (60).
+  Çıkarma: `scripts/extract_wall_frames.py`, config **2.0.0**, top eşiği
+  **0.45**, zor kare oranı ~%10, kamera sabit + top algılanan anlar.
+  Orijinal eğitim kaynağı `How to Train on a Tennis Wall` çıkarılmadı (sızıntı).
+- **Batch3 (kendi çekimlerimiz, 885 kare):** yedi video (…165–…174),
+  train 775 + valid 110 (…171). Aynı sıkı filtre, yükseltilmiş üst sınırlar.
+- **Etiketleme kuralı:** top yalnızca oyunda, raket yalnızca oyun/hazırlık
+  anında; duruş arası raketler etiketlenmez. Masa tenisi için incelenen
+  76 raket adayı da bu kurala göre etiketlenmedi.
+- **Dışlananlar:** masa tenisi 133 (112 + 21 onaylı); duvar için
+  `scripts/wall_exclude.txt` şu an boş (ekstrakson konuşma anlarını zaten
+  eledi; çalışma sırasında bulunan konuşma/ekranlar ayrıca eklenecek).
+- **Nihai sayılar (train/valid):** train 2230 kare (1767 ball / 1970 racket,
+  137 kutusuz), valid 350 kare (304 ball / 310 racket, 7 kutusuz).
+  Toplam etiketli 2580 kare. `test` 166 kareye dokunulmadı, hiç değerlendirme yapılmadı.
+- **Paket:** `wall_dataset_batch123/` içinde `train.zip` (2230 kare, 3737 kutu)
+  ve `valid.zip` (350 kare, 614 kutu), `pack_pilot.py` biçiminde, SHA256'lı
+  `wall_dataset_info.json` ile. Yedekler: `datasets_backup_wall_pre_batch2`,
+  `..._pre_batch3`, `..._batch123_labeled`.
+- **Sıradaki:** Colab'da birleşik veri üzerinde sıfırdan eğitim; eşik/test
+  ölçümü yalnızca valid üzerinden, test tek seferlik son ölçüm için.
+
 ## Doğrulama kaydı — 13 Kasım 2026
 
 ### RF-DETR Nano eğitimi ve model doğrulaması

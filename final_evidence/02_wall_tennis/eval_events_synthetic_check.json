@@ -1,0 +1,41 @@
+{
+  "tolerance_s": 0.08,
+  "overall": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5
+  },
+  "racket": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "wall": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "fhbh": {
+    "matched_racket": 1,
+    "classified_both": 1,
+    "correct": 1,
+    "accuracy_on_classified": 1.0,
+    "coverage": 1.0
+  },
+  "wall_position": {
+    "matched_with_position": 0,
+    "mean_normalized_error": null,
+    "coverage": null
+  },
+  "synthetic": true,
+  "note": "SYNTHETIC SANITY CHECK ONLY - not a measured result."
+}

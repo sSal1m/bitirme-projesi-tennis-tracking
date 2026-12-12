@@ -1,0 +1,6 @@
+video,time_s,event,shot_type,wall_x,wall_y
+# EXAMPLE ROWS BELOW ARE FORMAT ONLY - DELETE OR REPLACE WITH YOUR MANUAL LABELS.
+# One row per contact. event=racket (player hits the ball) or wall (ball hits wall).
+# shot_type for racket rows: FH | BH | unknown. wall_x/wall_y: normalized wall coords for wall rows (0..1), from calibration.
+example_video.mp4,1.200,racket,FH,,
+example_video.mp4,1.550,wall,unknown,0.500,0.500

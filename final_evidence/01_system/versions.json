@@ -1,0 +1,76 @@
+{
+  "git_commit": "c900c5bcd3c310e0d165a8f27813368da6610a35",
+  "git_branch": "main",
+  "commit_command": "git log -1 --format=%H",
+  "python_expected": "3.12.10",
+  "models": {
+    "models/wall-batch123.pth": {
+      "size_bytes": 122478469,
+      "sha256": "a82480311ecbbf76427e1249cd4348508f05c0d8d6ac5b74d0e39c0a911eae16",
+      "architecture": "RFDETRNano",
+      "resolution": 640,
+      "class_ids": {
+        "ball": 0,
+        "racket": 1
+      },
+      "sibling_json_present": true
+    },
+    "models/wall-nano.pth": {
+      "size_bytes": 122011461,
+      "sha256": "63ddb47bec53f12058e067e5b1468424020b477564b3a46a67c77f58d8900d9f",
+      "architecture": "RFDETRNano",
+      "resolution": 576,
+      "class_ids": {
+        "ball": 0,
+        "racket": 1
+      },
+      "sibling_json_present": true
+    },
+    "models/masa_tenisi_modeli/table-nano.pth": {
+      "size_bytes": 122478469,
+      "sha256": "1e3b57e54097ce9dd968093571741be04557a640291bcb8413e5fd83d5959dae",
+      "architecture": "RFDETRNano",
+      "resolution": 640,
+      "class_ids": {
+        "ball": 0,
+        "racket": 1
+      },
+      "sibling_json_present": true
+    },
+    "models/masa_tenisi_modeli/table-nano_batch1.pth": {
+      "size_bytes": 122478533,
+      "sha256": "446d9d76d096450fb1690cf265dfe0b3d3558b759c7fec6747d5df0562956ae4",
+      "architecture": "RFDETRNano",
+      "resolution": 640,
+      "class_ids": {
+        "ball": 0,
+        "racket": 1
+      },
+      "sibling_json_present": true
+    },
+    "models/pose_landmarker_lite.task": {
+      "size_bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "architecture": null,
+      "resolution": null,
+      "class_ids": null,
+      "sibling_json_present": false
+    }
+  },
+  "config_versions": {
+    "scripts/tt_extract_config.json": {
+      "config_version": "1.4.0"
+    },
+    "scripts/tt_extract_config_batch2.json": {
+      "config_version": "2.0.0"
+    },
+    "scripts/wall_extract_config.json": {
+      "config_version": "2.0.0"
+    }
+  },
+  "final_weights": {
+    "wall_tennis": "models/wall-batch123.pth",
+    "table_tennis": "models/masa_tenisi_modeli/table-nano.pth"
+  },
+  "notes": "Old weights kept as fallbacks: models/wall-nano.pth, models/masa_tenisi_modeli/table-nano_batch1.pth. Uncommitted working-tree changes exist at capture time (see 00_README)."
+}

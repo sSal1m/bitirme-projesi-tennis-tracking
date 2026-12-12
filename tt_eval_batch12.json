@@ -1,0 +1,108 @@
+{
+  "split": "test",
+  "conf_threshold": 0.3,
+  "pred_threshold_for_ap": 0.05,
+  "iou_threshold": 0.5,
+  "images_evaluated": 206,
+  "missing_images": [],
+  "overall": {
+    "per_class": {
+      "ball": {
+        "class": "ball",
+        "gt": 142,
+        "pred_at_threshold": 193,
+        "tp": 76,
+        "fp": 117,
+        "fn": 66,
+        "precision": 0.3938,
+        "recall": 0.5352,
+        "ap": 0.4814
+      },
+      "racket": {
+        "class": "racket",
+        "gt": 284,
+        "pred_at_threshold": 211,
+        "tp": 178,
+        "fp": 33,
+        "fn": 106,
+        "precision": 0.8436,
+        "recall": 0.6268,
+        "ap": 0.7394
+      }
+    },
+    "ball_detection": {
+      "frames_with_gt_ball": 142,
+      "frames_with_ball_detected": 76,
+      "rate": 0.5352
+    }
+  },
+  "per_video": {
+    "this_rally_didn_t_want_to_end_shorts-88b701": {
+      "images": 92,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 66,
+          "pred_at_threshold": 133,
+          "tp": 43,
+          "fp": 90,
+          "fn": 23,
+          "precision": 0.3233,
+          "recall": 0.6515,
+          "ap": 0.6137
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 136,
+          "pred_at_threshold": 84,
+          "tp": 69,
+          "fp": 15,
+          "fn": 67,
+          "precision": 0.8214,
+          "recall": 0.5074,
+          "ap": 0.636
+        }
+      },
+      "ball_detection": {
+        "frames_with_gt_ball": 66,
+        "frames_with_ball_detected": 43,
+        "rate": 0.6515
+      }
+    },
+    "very_effective_backhand_serve_tactic-a9e256": {
+      "images": 114,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 76,
+          "pred_at_threshold": 60,
+          "tp": 33,
+          "fp": 27,
+          "fn": 43,
+          "precision": 0.55,
+          "recall": 0.4342,
+          "ap": 0.4189
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 148,
+          "pred_at_threshold": 127,
+          "tp": 109,
+          "fp": 18,
+          "fn": 39,
+          "precision": 0.8583,
+          "recall": 0.7365,
+          "ap": 0.8362
+        }
+      },
+      "ball_detection": {
+        "frames_with_gt_ball": 76,
+        "frames_with_ball_detected": 33,
+        "rate": 0.4342
+      }
+    }
+  },
+  "model": "models\\masa_tenisi_modeli\\table-nano (1).pth",
+  "architecture": "RFDETRNano",
+  "resolution": 640
+}

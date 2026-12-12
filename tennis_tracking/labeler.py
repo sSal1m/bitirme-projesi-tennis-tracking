@@ -22,6 +22,24 @@ from PySide6.QtWidgets import (
 
 from .widgets import VideoCanvas, as_qimage
 
+EXCLUDE_FILE = Path(__file__).resolve().parents[1] / "scripts" / "tt_exclude.txt"
+
+
+WALL_EXCLUDE_FILE = Path(__file__).resolve().parents[1] / "scripts" / "wall_exclude.txt"
+
+
+def load_excluded_names():
+    """Basenames in scripts/tt_exclude.txt + wall_exclude.txt; never labelled."""
+    names = set()
+    for exclude_file in (EXCLUDE_FILE, WALL_EXCLUDE_FILE):
+        if not exclude_file.is_file():
+            continue
+        for line in exclude_file.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line and not line.startswith("#"):
+                names.add(Path(line).name)
+    return names
+
 
 class BoxCanvas(VideoCanvas):
     def __init__(self):
@@ -87,9 +105,15 @@ class LabelWindow(QMainWindow):
     def __init__(self, folder):
         super().__init__()
         self.folder = Path(folder)
-        self.images = sorted(self.folder.glob("*.jpg"))
+        excluded = load_excluded_names()
+        self.images = [
+            p for p in sorted(self.folder.glob("*.jpg")) if p.name not in excluded
+        ]
         if not self.images:
-            raise ValueError("Klasörde JPG kare bulunamadı. Önce scripts/extract_frames.py kullan.")
+            raise ValueError(
+                "Klasörde etiketlenecek JPG bulunamadı (hepsi tt_exclude.txt içinde olabilir). "
+                "Önce scripts/extract_frames.py kullan."
+            )
         self.index = 0
         self.file = self.folder / "_annotations.coco.json"
         self.records = {}

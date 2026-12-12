@@ -1,0 +1,38 @@
+{
+  "sport": "table_tennis",
+  "split_rule": "whole video per split (manifest split column); no video in two splits (verified)",
+  "splits": {
+    "train": {
+      "images": 803,
+      "boxes": 1211,
+      "per_class": {
+        "racket": 758,
+        "ball": 453
+      },
+      "empty_images": 212,
+      "labelled": true
+    },
+    "valid": {
+      "images": 127,
+      "boxes": 242,
+      "per_class": {
+        "racket": 171,
+        "ball": 71
+      },
+      "empty_images": 9,
+      "labelled": true
+    },
+    "test": {
+      "images": 206,
+      "boxes": 426,
+      "per_class": {
+        "racket": 284,
+        "ball": 142
+      },
+      "empty_images": 4,
+      "labelled": true
+    }
+  },
+  "internet_vs_own": "all labelled table videos are internet downloads; no own footage in labelled splits",
+  "notes": "val in manifest == valid folder. Excluded frames (133 total incl. wall-named) filtered from packed COCOs; see manifest excluded column."
+}

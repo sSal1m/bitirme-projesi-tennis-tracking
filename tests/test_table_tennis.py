@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 from copy import deepcopy
 from pathlib import Path
@@ -12,17 +13,25 @@ from PySide6.QtWidgets import QMessageBox
 
 from tennis_tracking.analysis import AnalysisCancelled
 from tennis_tracking.app import MainWindow
+from tennis_tracking.detection import Candidate
 from tennis_tracking.domain import Sample
 from tennis_tracking.table_tennis import (
+    RacketDetection,
+    RacketTracker,
     TableBallDetector,
     TableBounce,
     TableCalibration,
+    TableRFDETRDetector,
     TableSession,
+    TableShot,
     TableStore,
+    TemporalBallFilter,
     analyze_table,
     create_table_demo,
     detect_bounces,
+    detect_shots,
     export_table_csv,
+    verify_model_files,
 )
 
 
@@ -208,4 +217,292 @@ def test_table_calibration_and_target_share_video_coordinates(qapp, tmp_path, ta
     restored = tab.store.load(tab.session.id)
     assert restored.calibration.target == [0.1, 0.2, 0.6, 0.7]
     assert json.loads((tab.store.root / f"{tab.session.id}.json").read_text("utf-8"))["sport"] == "table_tennis"
+    window.close()
+
+
+def _candidate(xy, confidence=0.9):
+    return Candidate(list(xy), 0.01, confidence)
+
+
+def test_temporal_filter_rejects_static_ball():
+    ball_filter = TemporalBallFilter(enabled=True, radius=0.004, min_frames=5)
+    kept = [len(ball_filter.apply([_candidate([0.5, 0.5])])) for _ in range(7)]
+    assert kept == [1, 1, 1, 1, 0, 0, 0]
+
+
+def test_temporal_filter_keeps_moving_ball():
+    ball_filter = TemporalBallFilter(enabled=True, radius=0.004, min_frames=5)
+    kept = [
+        len(ball_filter.apply([_candidate([0.1 + 0.05 * i, 0.5])])) for i in range(7)
+    ]
+    assert kept == [1] * 7
+
+
+def test_temporal_filter_disabled_passes_static_ball():
+    ball_filter = TemporalBallFilter(enabled=False)
+    kept = [len(ball_filter.apply([_candidate([0.5, 0.5])])) for _ in range(7)]
+    assert kept == [1] * 7
+
+
+def test_temporal_filter_resets_after_gap():
+    ball_filter = TemporalBallFilter(enabled=True, radius=0.004, min_frames=5)
+    for _ in range(4):
+        assert len(ball_filter.apply([_candidate([0.5, 0.5])])) == 1
+    assert ball_filter.apply([]) == []
+    assert len(ball_filter.apply([_candidate([0.5, 0.5])])) == 1
+
+
+def _write_dummy_model(tmp_path, sha256_value=None):
+    weights = tmp_path / "table-nano.pth"
+    weights.write_bytes(b"dummy-weights")
+    digest = hashlib.sha256(weights.read_bytes()).hexdigest()
+    meta = {
+        "architecture": "RFDETRNano",
+        "resolution": 640,
+        "class_ids": {"ball": 0, "racket": 1},
+        "sha256": sha256_value if sha256_value is not None else digest,
+    }
+    (tmp_path / "table-nano.json").write_text(json.dumps(meta), encoding="utf-8")
+    return weights, meta
+
+
+def test_verify_model_files_ok(tmp_path):
+    weights, meta = _write_dummy_model(tmp_path)
+    verified = verify_model_files(weights)
+    assert verified["resolution"] == 640
+    assert verified["ball_id"] == 0 and verified["racket_id"] == 1
+    assert verified["sha256"] == meta["sha256"]
+
+
+def test_verify_model_files_rejects_wrong_sha(tmp_path):
+    weights, _meta = _write_dummy_model(tmp_path, sha256_value="0" * 64)
+    with pytest.raises(ValueError, match="SHA256"):
+        verify_model_files(weights)
+
+
+def test_verify_model_files_missing_raises(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        verify_model_files(tmp_path / "yok.pth")
+    weights, _meta = _write_dummy_model(tmp_path)
+    weights.with_suffix(".json").unlink()
+    with pytest.raises(FileNotFoundError):
+        TableRFDETRDetector(weights)
+
+
+def test_analyze_falls_back_to_color_when_model_missing(tmp_path, table_demo):
+    session = deepcopy(table_demo)
+    session.synthetic = False
+    session.detector_model_path = str(tmp_path / "missing.pth")
+    result = analyze_table(session)
+    assert result.detector_kind == "color"
+    assert result.detector_model_name == "missing.pth"
+    assert result.detector_model_resolution == 0
+    assert any("renk tabanlı yedek" in w for w in result.warnings)
+    assert len(result.bounces) >= 4
+    assert table_demo.detector_kind == ""
+
+
+def test_session_detector_settings_roundtrip_and_validation(table_calibration):
+    session = TableSession("x.mp4", table_calibration, duration=10)
+    assert session.detector_confidence == 0.3 and session.temporal_filter is True
+    restored = TableSession.from_dict(session.to_dict())
+    assert restored.detector_confidence == 0.3 and restored.temporal_filter is True
+    assert restored.detector_model_resolution == 0
+    bad = session.to_dict()
+    bad["detector_confidence"] = 2.0
+    with pytest.raises(ValueError):
+        TableSession.from_dict(bad)
+    bad_sha = session.to_dict()
+    bad_sha["detector_model_sha256"] = "xyz"
+    with pytest.raises(ValueError):
+        TableSession.from_dict(bad_sha)
+
+
+def test_table_tab_shows_detector_info(qapp, tmp_path, table_demo):
+    window = MainWindow(tmp_path)
+    tab = window.table_tennis
+    assert tab.detector_info.text()
+    tab.load_session(deepcopy(table_demo))
+    assert tab.detector_info.text()
+    window.close()
+
+
+def _shot_frames(points, rackets=None, conf=0.9):
+    return [
+        {"t": t, "ball": list(xy), "conf": conf, "rackets": rackets or []}
+        for t, xy in points
+    ]
+
+
+def test_detect_shot_at_reversal_near_racket(table_calibration):
+    frames = _shot_frames(
+        [(0, (0.2, 0.5)), (0.05, (0.3, 0.5)), (0.1, (0.22, 0.5)), (0.15, (0.3, 0.5))],
+        rackets=[[0.26, 0.44, 0.34, 0.56]],
+    )
+    shots, _stats = detect_shots(frames, table_calibration)
+    assert len(shots) == 1
+    assert shots[0].t == pytest.approx(0.05)
+    assert shots[0].kind == "unknown" and not shots[0].reviewed
+    assert shots[0].racket_box == [0.26, 0.44, 0.34, 0.56]
+
+
+def test_detect_shot_rejected_when_racket_far(table_calibration):
+    frames = _shot_frames(
+        [(0, (0.2, 0.5)), (0.05, (0.3, 0.5)), (0.1, (0.22, 0.5)), (0.15, (0.3, 0.5))],
+        rackets=[[0.8, 0.44, 0.88, 0.56]],
+    )
+    shots, stats = detect_shots(frames, table_calibration)
+    assert shots == []
+    assert stats["rejected_no_racket"] >= 1
+
+
+def test_detect_shot_rejected_when_racket_absent(table_calibration):
+    frames = _shot_frames(
+        [(0, (0.2, 0.5)), (0.05, (0.3, 0.5)), (0.1, (0.22, 0.5)), (0.15, (0.3, 0.5))],
+    )
+    shots, stats = detect_shots(frames, table_calibration)
+    assert shots == []
+    assert stats["rejected_no_racket"] >= 1
+
+
+def test_table_bounce_is_not_a_shot(table_calibration):
+    point = table_calibration.project([0.5, 0.5], inverse=True)
+    frames = _shot_frames(
+        [
+            (0, (point[0], point[1] - 0.06)),
+            (0.05, tuple(point)),
+            (0.1, (point[0], point[1] - 0.09)),
+        ],
+        rackets=[[point[0] - 0.04, point[1] - 0.05, point[0] + 0.04, point[1] + 0.05]],
+    )
+    shots, stats = detect_shots(frames, table_calibration)
+    assert shots == []
+    assert stats["bounce_like_excluded"] == 1
+
+
+def test_detect_shots_merges_close_candidates(table_calibration):
+    points = [
+        (0, (0.2, 0.5)), (0.05, (0.3, 0.5)), (0.1, (0.22, 0.5)),
+        (0.15, (0.32, 0.5)), (0.2, (0.24, 0.5)),
+    ]
+    confs = [0.9, 0.6, 0.95, 0.7, 0.9]
+    frames = [
+        {"t": t, "ball": list(xy), "conf": conf, "rackets": [[0.18, 0.44, 0.38, 0.56]]}
+        for (t, xy), conf in zip(points, confs)
+    ]
+    shots, _stats = detect_shots(frames, table_calibration)
+    assert len(shots) == 1
+    assert shots[0].t == pytest.approx(0.1)
+
+
+def test_racket_tracker_ignores_transient_detections():
+    tracker = RacketTracker()
+    det = RacketDetection([0.3, 0.4, 0.4, 0.5], 0.9)
+    assert tracker.update(0.0, [det]) == []
+    assert len(tracker.update(0.016, [det])) == 1
+    far = RacketDetection([0.8, 0.4, 0.9, 0.5], 0.9)
+    assert tracker.update(0.032, [far]) == []
+
+
+def test_session_shots_roundtrip_and_legacy_defaults(table_calibration):
+    session = TableSession("x.mp4", table_calibration, duration=10)
+    session.shots.append(
+        TableShot(1.5, [0.5, 0.5], [0.45, 0.45, 0.55, 0.55], 0.8, kind="forehand")
+    )
+    restored = TableSession.from_dict(session.to_dict())
+    assert restored.shots[0].kind == "forehand"
+    assert restored.racket_confidence == 0.3
+    legacy = session.to_dict()
+    for key in ("shots", "racket_confidence", "racket_detections"):
+        legacy.pop(key)
+    restored_legacy = TableSession.from_dict(legacy)
+    assert restored_legacy.shots == [] and restored_legacy.racket_detections == []
+
+
+def test_table_tab_shot_panel_present(qapp, tmp_path, table_demo):
+    window = MainWindow(tmp_path)
+    tab = window.table_tennis
+    tab.load_session(deepcopy(table_demo))
+    assert tab.shot_events.columnCount() == 4
+    assert tab.shot_events.rowCount() == 0
+    window.close()
+
+
+def test_table_canvas_clicks_do_not_crash_on_table_session(qapp, tmp_path, table_demo):
+    from tennis_tracking.table_tennis_ui import TableCanvas
+
+    window = MainWindow(tmp_path)
+    tab = window.table_tennis
+    tab.load_session(deepcopy(table_demo))
+    window.show()
+    qapp.processEvents()
+
+    canvas = tab.canvas
+    assert isinstance(canvas, TableCanvas)
+    rect = canvas.image_rect()
+    center = QPoint(round(rect.center().x()), round(rect.center().y()))
+    # view mode: press + move must not raise (wall attribute regression)
+    QTest.mousePress(canvas, Qt.LeftButton, pos=center)
+    QTest.mouseRelease(canvas, Qt.LeftButton, pos=center)
+    QTest.mouseMove(canvas, pos=center)
+
+    # calibrate mode: four clicks place corners through the real handler
+    tab.calibrate()
+    qapp.processEvents()
+    fracs = [(0.3, 0.35), (0.7, 0.35), (0.72, 0.65), (0.28, 0.65)]
+    for fx, fy in fracs:
+        QTest.mouseClick(
+            canvas,
+            Qt.LeftButton,
+            pos=QPoint(round(rect.x() + fx * rect.width()), round(rect.y() + fy * rect.height())),
+        )
+        qapp.processEvents()
+    assert len(tab.session.calibration.corners) == 4
+    assert canvas.mode == "view"
+
+    # corner drag in view mode moves the table corner, not a wall attribute
+    corner = tab.session.calibration.corners[0]
+    spot = QPoint(
+        round(rect.x() + corner[0] * rect.width()),
+        round(rect.y() + corner[1] * rect.height()),
+    )
+    QTest.mousePress(canvas, Qt.LeftButton, pos=spot)
+    QTest.mouseRelease(canvas, Qt.LeftButton, pos=spot)
+    window.close()
+
+
+def test_sidebar_history_switches_with_table_tab(qapp, tmp_path, demo, table_demo, monkeypatch):
+    window = MainWindow(tmp_path)
+    window.open_session(deepcopy(demo))
+    window.persist()
+    tab = window.table_tennis
+    tab.load_session(deepcopy(table_demo))
+    tab.persist()
+
+    def texts():
+        return [window.history.item(i).text() for i in range(window.history.count())]
+
+    assert window.history_label.text() == "ANTRENMAN GEÇMİŞİ"
+    assert any(demo.name in text for text in texts())
+    window.tabs.setCurrentWidget(tab)
+    assert window.history_label.text() == "MASA TENİSİ GEÇMİŞİ"
+    assert any(table_demo.name in text for text in texts())
+
+    item = next(
+        window.history.item(i)
+        for i in range(window.history.count())
+        if window.history.item(i).data(Qt.UserRole) == table_demo.id
+    )
+    window.load_history(item)
+    assert tab.session.id == table_demo.id
+
+    monkeypatch.setattr(QMessageBox, "question", lambda *args: QMessageBox.Yes)
+    window.history.setCurrentItem(item)
+    window.delete_history()
+    assert tab.store.list() == []
+    assert window.history.count() == 0
+
+    window.tabs.setCurrentWidget(window.tabs.widget(0))
+    assert window.history_label.text() == "ANTRENMAN GEÇMİŞİ"
+    assert any(demo.name in text for text in texts())
     window.close()

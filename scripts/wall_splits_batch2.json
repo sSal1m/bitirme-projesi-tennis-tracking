@@ -1,0 +1,34 @@
+{
+  "TENİS DUVAR ÇALIŞMASI Tek Başına Tenis Oyununu Nasıl Geliştirebilirsin.mp4": {
+    "split": "train",
+    "cap": 220
+  },
+  "The Ultimate Tennis Wall Practice Session.mp4": {
+    "split": "train",
+    "cap": 170
+  },
+  "Tennis Forehand Wall Practice.mp4": {
+    "split": "train",
+    "cap": 60
+  },
+  "How to hit the perfect forehand using the tennis wall. For beginners.mp4": {
+    "split": "train",
+    "cap": 100
+  },
+  "Target Training 🎯.mp4": {
+    "split": "valid",
+    "cap": 60
+  },
+  "Tennis Wall Drills   20+ Drills To Improve Using A Practice Wall.mp4": {
+    "split": "train",
+    "cap": 160
+  },
+  "Is the TENNIS WALL making your TECHNIQUE worse.mp4": {
+    "split": "train",
+    "cap": 60
+  },
+  "wall practice, it gets better #tennis #tennisshorts #tennispractice #amateurtennis #swingvision.mp4": {
+    "split": "train",
+    "cap": 25
+  }
+}

@@ -32,3 +32,21 @@ models/*
 !models/README.md
 !models/pose_landmarker_lite.sha256
 !models/pose_landmarker_lite.task
+
+# Table-tennis labelled-frame dataset lives outside the repo and is never
+# committed (labels in _annotations.coco.json refer to these stable names).
+table_tennis_frames/
+table_tennis_frames_dryrun/
+**/table_tennis_frames/
+
+# Wall-dataset backups and the packed Colab bundle stay local / on Drive only.
+datasets_backup_*/
+wall_dataset_batch123/
+
+# Evidence pack: heavy artefacts stay local (frames, sessions, videos).
+final_evidence/**/error_frames/
+final_evidence/**/good_table_test/
+final_evidence/**/good_wall_valid/
+final_evidence/**/failures_table/
+final_evidence/**/failures_wall_valid/
+final_evidence/**/pipeline_runs/*_session.json

@@ -223,7 +223,8 @@ class MainWindow(QMainWindow):
         self.demo_btn = button("Örnek oturumu keşfet", self.load_demo)
         side.addWidget(self.demo_btn)
         side.addSpacing(20)
-        side.addWidget(QLabel("ANTRENMAN GEÇMİŞİ"))
+        self.history_label = QLabel("ANTRENMAN GEÇMİŞİ")
+        side.addWidget(self.history_label)
         self.history = QListWidget()
         self.history.itemClicked.connect(self.load_history)
         self.history.currentItemChanged.connect(self.update_delete_history_button)
@@ -1250,7 +1251,33 @@ class MainWindow(QMainWindow):
             f"DUVAR TENIS\nVurus {s['strokes']}   FH {s['forehand']} / BH {s['backhand']}\nHedef {hit}   Tahmin {speed} km/h\nIncelenen {s['reviewed']}/{s['strokes']}"
         )
 
+    def _sidebar_is_table(self):
+        tab = getattr(self, "table_tennis", None)
+        return tab is not None and self.tabs.currentWidget() is tab
+
+    def refresh_table_history(self):
+        selected = self.history.currentItem()
+        selected_id = selected.data(Qt.UserRole) if selected else None
+        self.history.clear()
+        for session_id, name, created in self.table_tennis.store.list():
+            entry = QListWidgetItem(f"{name}\n{created[:10]} · Masa tenisi")
+            entry.setData(Qt.UserRole, session_id)
+            self.history.addItem(entry)
+            if session_id == selected_id:
+                self.history.setCurrentItem(entry)
+        self.update_delete_history_button()
+
+    def _sync_sidebar_history(self):
+        if self._sidebar_is_table():
+            self.history_label.setText("MASA TENİSİ GEÇMİŞİ")
+        else:
+            self.history_label.setText("ANTRENMAN GEÇMİŞİ")
+        self.refresh_history()
+
     def refresh_history(self):
+        if self._sidebar_is_table():
+            self.refresh_table_history()
+            return
         rows = self.store.list()
         selected = self.history.currentItem()
         selected_id = selected.data(Qt.UserRole) if selected else None
@@ -1284,6 +1311,15 @@ class MainWindow(QMainWindow):
         if item is None or self.is_busy():
             return
         session_id = item.data(Qt.UserRole)
+        if self._sidebar_is_table():
+            combo = self.table_tennis.history
+            for index in range(combo.count()):
+                if combo.itemData(index) == session_id:
+                    combo.setCurrentIndex(index)
+                    break
+            self.table_tennis.delete_history()
+            self.refresh_table_history()
+            return
         answer = QMessageBox.question(
             self,
             "Antrenmanı sil",
@@ -1338,6 +1374,14 @@ class MainWindow(QMainWindow):
         self.device_preview.setText("Henüz analiz yok.")
 
     def load_history(self, item):
+        if self._sidebar_is_table():
+            try:
+                tt_session = self.table_tennis.store.load(item.data(Qt.UserRole))
+            except Exception as exc:
+                self.error(str(exc))
+                return
+            self.table_tennis.load_session(tt_session)
+            return
         try:
             session = self.store.load(item.data(Qt.UserRole))
             if not Path(session.video_path).is_file():
@@ -1620,6 +1664,7 @@ class MainWindow(QMainWindow):
         else:
             self.table_tennis.player.pause()
             self.title.setText(self.session.name if self.session else "Bir duvar. Daha iyi bir oyun.")
+        self._sync_sidebar_history()
 
 
 def main():

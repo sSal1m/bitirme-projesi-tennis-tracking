@@ -15,7 +15,7 @@ from tennis_tracking.modelinfo import (
 from tennis_tracking.storage import SessionStore
 
 
-def _bundled(root, name="wall-nano.pth"):
+def _bundled(root, name="wall-batch123.pth"):
     models = root / "models"
     models.mkdir(parents=True, exist_ok=True)
     path = models / name
@@ -27,13 +27,13 @@ def test_bundled_model_is_found_when_present(tmp_path):
     model = _bundled(tmp_path)
     path, message = startup_model_state(tmp_path)
     assert path == model
-    assert "wall-nano.pth" in message
+    assert "wall-batch123.pth" in message
 
 
 def test_missing_bundled_model_is_reported(tmp_path):
     path, message = startup_model_state(tmp_path)
     assert path is None
-    assert "wall-nano.pth" in message
+    assert "wall-batch123.pth" in message
     assert "deneysel" in message.lower()
     # The wording must stay non-categorical: the colour tracker *may* fail.
     assert "bulamayabilir" in message
@@ -43,7 +43,7 @@ def test_missing_bundled_model_is_reported(tmp_path):
 def test_default_model_path_is_relative_to_the_project_root(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)  # a completely different working directory
     path = default_model_path()
-    assert path == ROOT / "models" / "wall-nano.pth"
+    assert path == ROOT / "models" / "wall-batch123.pth"
     assert path.is_absolute()
     assert ROOT in path.parents
 
@@ -98,13 +98,13 @@ def test_app_starts_in_rfdetr_when_bundled_model_exists(qapp, tmp_path, monkeypa
     window = MainWindow(tmp_path)
     assert window.detector.currentIndex() == 1
     assert window.model_path == str(model)
-    assert "wall-nano.pth" in window.model_label.text()
+    assert "wall-batch123.pth" in window.model_label.text()
     window.close()
 
 
 def test_app_falls_back_to_colour_mode_with_a_warning(qapp, tmp_path, monkeypatch):
     monkeypatch.setattr(
-        "tennis_tracking.app.startup_model_state", lambda *a, **k: (None, "wall-nano.pth yok")
+        "tennis_tracking.app.startup_model_state", lambda *a, **k: (None, "wall-batch123.pth yok")
     )
     window = MainWindow(tmp_path)
     assert window.detector.currentIndex() == 0
@@ -115,7 +115,7 @@ def test_app_falls_back_to_colour_mode_with_a_warning(qapp, tmp_path, monkeypatc
 
 def test_colour_tracker_shows_a_visible_warning_banner(qapp, tmp_path, monkeypatch):
     monkeypatch.setattr(
-        "tennis_tracking.app.startup_model_state", lambda *a, **k: (None, "wall-nano.pth yok")
+        "tennis_tracking.app.startup_model_state", lambda *a, **k: (None, "wall-batch123.pth yok")
     )
     window = MainWindow(tmp_path)
     window.show()
@@ -145,7 +145,7 @@ def test_setup_summary_reports_detector_model_corners_target_distance(
     window = MainWindow(tmp_path)
     text = window.setup_summary.text()
     assert "RF-DETR" in text
-    assert "wall-nano.pth" in text
+    assert "wall-batch123.pth" in text
     assert "0/4 köşe" in text
     assert "Hedef" in text
     assert "Mesafe" in text

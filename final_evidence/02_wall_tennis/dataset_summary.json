@@ -1,0 +1,51 @@
+{
+  "sport": "wall_tennis",
+  "split_rule": "whole video/session per split; no frame of a video in two splits (verified, overlap=0)",
+  "splits": {
+    "train": {
+      "images": 2230,
+      "boxes": 3737,
+      "per_class": {
+        "ball": 1767,
+        "racket": 1970
+      },
+      "empty_images": 137,
+      "labelled": true
+    },
+    "valid": {
+      "images": 350,
+      "boxes": 614,
+      "per_class": {
+        "racket": 310,
+        "ball": 304
+      },
+      "empty_images": 7,
+      "labelled": true
+    },
+    "test": {
+      "images": 166,
+      "labelled": false
+    }
+  },
+  "own_footage_video_keys": [
+    "0044cb30cbec4664",
+    "5341795e4f1bbb1a",
+    "60e83e95b33507b0",
+    "774851ffc215cae0",
+    "9dfdcdad9a799d95",
+    "aad41ac05a1f7c93",
+    "eb00fa65bdfafb1f"
+  ],
+  "internet_video_keys": [
+    "0fca65f97adaa678",
+    "67002aa1dcd6eb2a",
+    "8b6e249ae6ee8daa",
+    "8c2e3f0e93cf71df",
+    "a7e7a0cd04d4c2cb",
+    "ab5d1c5d2bcbe8d5",
+    "b1906ccd6031427b",
+    "ec8115812aa0af8b"
+  ],
+  "internet_vs_own": "batch2 = internet downloads (train + Target valid); batch3 = own footage in eğitim_videoları (train + …3171 valid). Test (166) is a separate pre-existing recording, unlabelled.",
+  "test_status": "NOT MEASURED (no COCO annotations)"
+}

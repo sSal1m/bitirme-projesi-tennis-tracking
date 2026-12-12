@@ -1,0 +1,123 @@
+{
+  "sport": "table",
+  "split": "test",
+  "detector": "rfdetr",
+  "temporal_filter": "off",
+  "weights": "models\\masa_tenisi_modeli\\table-nano.pth",
+  "architecture": "RFDETRNano",
+  "resolution": 640,
+  "conf_threshold": 0.3,
+  "pred_threshold": 0.05,
+  "iou_threshold": 0.5,
+  "images_evaluated": 206,
+  "missing_images": [],
+  "per_class": {
+    "ball": {
+      "class": "ball",
+      "gt": 142,
+      "tp": 76,
+      "fp": 117,
+      "fn": 66,
+      "precision": 0.3938,
+      "recall": 0.5352,
+      "f1": 0.4537,
+      "ap": 0.4814
+    },
+    "racket": {
+      "class": "racket",
+      "gt": 284,
+      "tp": 178,
+      "fp": 33,
+      "fn": 106,
+      "precision": 0.8436,
+      "recall": 0.6268,
+      "f1": 0.7192,
+      "ap": 0.7394
+    }
+  },
+  "overall": {
+    "ap50": 0.6104,
+    "tp": 254,
+    "fp": 150,
+    "fn": 172,
+    "precision": 0.6287,
+    "recall": 0.5962,
+    "f1": 0.612
+  },
+  "per_video": {
+    "this_rally_didn_t_want_to_end_shorts-88b701": {
+      "images": 92,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 66,
+          "tp": 43,
+          "fp": 90,
+          "fn": 23,
+          "precision": 0.3233,
+          "recall": 0.6515,
+          "f1": 0.4322,
+          "ap": 0.6137
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 136,
+          "tp": 69,
+          "fp": 15,
+          "fn": 67,
+          "precision": 0.8214,
+          "recall": 0.5074,
+          "f1": 0.6273,
+          "ap": 0.636
+        }
+      },
+      "overall": {
+        "ap50": 0.6249,
+        "tp": 112,
+        "fp": 105,
+        "fn": 90,
+        "precision": 0.5161,
+        "recall": 0.5545,
+        "f1": 0.5346
+      }
+    },
+    "very_effective_backhand_serve_tactic-a9e256": {
+      "images": 114,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 76,
+          "tp": 33,
+          "fp": 27,
+          "fn": 43,
+          "precision": 0.55,
+          "recall": 0.4342,
+          "f1": 0.4853,
+          "ap": 0.4189
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 148,
+          "tp": 109,
+          "fp": 18,
+          "fn": 39,
+          "precision": 0.8583,
+          "recall": 0.7365,
+          "f1": 0.7927,
+          "ap": 0.8362
+        }
+      },
+      "overall": {
+        "ap50": 0.6276,
+        "tp": 142,
+        "fp": 45,
+        "fn": 82,
+        "precision": 0.7594,
+        "recall": 0.6339,
+        "f1": 0.691
+      }
+    }
+  },
+  "dataset": "C:\\Users\\Digital World\\Videos\\table_tennis_dataset_batch12",
+  "note": "Operating point 0.30 was fixed from validation sweeps before this test run; thresholds were NOT tuned on test."
+}

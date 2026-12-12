@@ -1,0 +1,6027 @@
+{
+  "sport": "wall",
+  "split": "test",
+  "detector": "hsv",
+  "temporal_filter": "n/a",
+  "weights": null,
+  "architecture": null,
+  "resolution": null,
+  "conf_threshold": 0.35,
+  "pred_threshold": 0.05,
+  "iou_threshold": 0.5,
+  "images_evaluated": 166,
+  "missing_images": [],
+  "per_class": {
+    "ball": {
+      "class": "ball",
+      "gt": 145,
+      "tp": 60,
+      "fp": 141,
+      "fn": 85,
+      "precision": 0.2985,
+      "recall": 0.4138,
+      "f1": 0.3468,
+      "ap": 0.2411
+    },
+    "racket": {
+      "class": "racket",
+      "gt": 114,
+      "tp": 0,
+      "fp": 0,
+      "fn": 114,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "ap": 0.0
+    }
+  },
+  "overall": {
+    "ap50": 0.1206,
+    "tp": 60,
+    "fp": 141,
+    "fn": 199,
+    "precision": 0.2985,
+    "recall": 0.2317,
+    "f1": 0.2609
+  },
+  "per_video": {
+    "4bafc320d8718ac1_0000000": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000015": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000030": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000045": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000060": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000075": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000090": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000105": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000120": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000135": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000150": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000165": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000180": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000195": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000210": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000225": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000240": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000255": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000270": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000285": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000300": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000315": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000330": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000345": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000360": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000375": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000390": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000405": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000420": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000435": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000450": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000465": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000480": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000495": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000510": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000525": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000540": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000555": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000570": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000585": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000600": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000615": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000630": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000645": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000660": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0000675": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0000690": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0000705": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0000720": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0000735": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000750": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000765": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000780": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000795": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000810": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000825": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000840": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0000855": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0000870": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0000885": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0000900": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000915": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000930": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000945": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0000960": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0000975": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0000990": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001005": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001020": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001035": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001050": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001065": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001080": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001095": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001110": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001125": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0001140": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001155": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001170": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001185": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001200": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001215": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001230": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001245": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001260": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001275": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001290": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001305": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001320": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001335": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0001350": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001365": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001380": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001395": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001410": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001425": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001440": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001455": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001470": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001485": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001500": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001515": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001530": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001545": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0001560": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001575": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001590": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001605": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001620": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001635": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001650": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001665": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001680": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001695": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001710": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001725": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "ap": 0.5
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.25,
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.3333,
+        "recall": 0.5,
+        "f1": 0.4
+      }
+    },
+    "4bafc320d8718ac1_0001740": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001755": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001770": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001785": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001800": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 4,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001815": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001830": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001845": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0001860": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001875": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0001890": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001905": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.1429,
+          "recall": 1.0,
+          "f1": 0.25,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.1429,
+        "recall": 1.0,
+        "f1": 0.25
+      }
+    },
+    "4bafc320d8718ac1_0001920": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.1111,
+          "recall": 1.0,
+          "f1": 0.2,
+          "ap": 0.5
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.25,
+        "tp": 1,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.1111,
+        "recall": 1.0,
+        "f1": 0.2
+      }
+    },
+    "4bafc320d8718ac1_0001935": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001950": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001965": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0001980": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0001995": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002010": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002025": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002040": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002055": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002070": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0002085": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0002100": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002115": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002130": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002145": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002160": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002175": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002190": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002205": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002220": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002235": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002250": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002265": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333
+      }
+    },
+    "4bafc320d8718ac1_0002280": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333
+      }
+    },
+    "4bafc320d8718ac1_0002295": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333
+      }
+    },
+    "4bafc320d8718ac1_0002310": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002325": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0002340": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.3333,
+        "recall": 0.5,
+        "f1": 0.4
+      }
+    },
+    "4bafc320d8718ac1_0002355": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0002370": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "4bafc320d8718ac1_0002385": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0002400": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "4bafc320d8718ac1_0002415": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0002430": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002445": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "4bafc320d8718ac1_0002460": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "4bafc320d8718ac1_0002475": {
+      "images": 1,
+      "per_class": {
+        "ball": {
+          "class": "ball",
+          "gt": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ap": 1.0
+        },
+        "racket": {
+          "class": "racket",
+          "gt": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        }
+      },
+      "overall": {
+        "ap50": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "dataset": "datasets\\wall",
+  "note": "Operating point 0.30 was fixed from validation sweeps before this test run; thresholds were NOT tuned on test."
+}

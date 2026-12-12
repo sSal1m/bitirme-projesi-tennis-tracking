@@ -1,0 +1,6 @@
+OS: Windows-11-10.0.26300-SP0
+Python: 3.12.10 (C:/tennisTracking-main/.venv/Scripts/python.exe)
+CPU: 13th Gen Intel Core i7-13650HX
+GPU physical: NVIDIA GeForce RTX 4050 Laptop GPU (driver 581.86, nvidia-smi present)
+PyTorch: 2.15.0+cpu (CPU-only build, torch.version.cuda=None, cuda.is_available()=False) -> local inference ran on CPU despite the GPU being present.
+Full pip freeze: see pip_freeze.txt in this folder.
